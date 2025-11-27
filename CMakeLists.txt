@@ -21,9 +21,9 @@ endif()
 option(DISABLE_PCAP_PARSE         "Disable PCAP file parse" OFF) 
 option(ENABLE_TRANSFORM           "Enable transform functions" OFF)
 
-option(ENABLE_MODIFY_RECVBUF       "Enable modify size of RCVBUF" OFF)
+option(ENABLE_MODIFY_RECVBUF      "Enable modify size of RCVBUF" ON)
 option(ENABLE_WAIT_IF_QUEUE_EMPTY "Enable waiting for a while in handle thread if the queue is empty" OFF)
-option(ENABLE_EPOLL_RECEIVE       "Receive packets with epoll() instead of select()" OFF)
+option(ENABLE_EPOLL_RECEIVE       "Receive packets with epoll() instead of select()" ON)
 
 option(ENABLE_STAMP_WITH_LOCAL    "Enable stamp point cloud with local time" OFF)
 option(ENABLE_PCL_POINTCLOUD      "Enable PCL Point Cloud" OFF)
